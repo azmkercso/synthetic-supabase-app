@@ -1,0 +1,5 @@
+packages: []
+
+onlyBuiltDependencies:
+  - '@aws-amplify/hosting'
+  - esbuild
