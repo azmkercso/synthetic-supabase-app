@@ -3,20 +3,31 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "workspaces": [
+    "aws-blocks"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "sandbox": "npx cdk deploy --all --require-approval never",
+    "sandbox:destroy": "npx cdk destroy --all"
   },
   "dependencies": {
+    "@aws-blocks/blocks": "*",
     "@supabase/supabase-js": "^2.45.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
+    "@types/node": "^20.0.0",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
     "@vitejs/plugin-react": "^4.3.1",
+    "aws-cdk-lib": "^2.257.0",
+    "constructs": "^10.6.0",
+    "esbuild": "^0.27.1",
+    "tsx": "^4.7.0",
     "typescript": "^5.5.3",
     "vite": "^5.4.0"
   },
