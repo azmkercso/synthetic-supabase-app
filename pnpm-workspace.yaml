@@ -1,0 +1,6 @@
+packages:
+  - "aws-blocks"
+
+onlyBuiltDependencies:
+  - "@aws-amplify/hosting"
+  - esbuild
